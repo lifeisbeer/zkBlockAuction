@@ -1,0 +1,49 @@
+# Node modules
+/node_modules
+
+# Compilation output
+/dist
+
+# pnpm deploy output
+/bundle
+
+# Hardhat Build Artifacts
+/artifacts
+
+# Hardhat compilation (v2) support directory
+/cache
+
+# Typechain output
+/types
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Hardhat coverage reports
+/coverage
+
+# Research paper
+/paper/
+
+# Gas snapshot files
+/.gas-snapshot
+
+# Snapshot cheatcodes output
+/snapshots
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Local simulation state
+/scripts/state/
+
+# Intermediate circuit setup files
+/circuits/PoT/
+/circuits/keys/*_0000.zkey
+
+# Optional: omit Copilot-specific instructions
+/.github/copilot-instructions.md
